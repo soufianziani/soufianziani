@@ -1,12 +1,7 @@
 {
   "login": "soufianziani",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "days": [
-    {
-      "date": "2025-12-06",
-      "contributionCount": 9,
-      "contributionLevel": "FIRST_QUARTILE"
-    },
     {
       "date": "2025-12-07",
       "contributionCount": 1,
@@ -1824,7 +1819,12 @@
     },
     {
       "date": "2026-12-05",
-      "contributionCount": 5,
+      "contributionCount": 12,
+      "contributionLevel": "FIRST_QUARTILE"
+    },
+    {
+      "date": "2026-12-06",
+      "contributionCount": 1,
       "contributionLevel": "FIRST_QUARTILE"
     }
   ],
